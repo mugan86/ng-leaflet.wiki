@@ -25,3 +25,21 @@ Execute this command
 ```
 yarn add -D @commitlint/{cli,config-conventional}
 ```
+
+Configure commitlint to use conventional config
+```echo "module.exports = { extends: ['@commitlint/config-conventional'] };" > commitlint.config.js```
+
+Add commit-msg hook in Husky
+
+```
+.husky/commit-msg
+-------------------
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+npx --no-install commitlint --edit "$1"
+```
+Add `chmod a+x .husky/commit-msg`
+
+Use this reference to add correct commits follow Git Conventional Commits Styleguide:
+https://www.conventionalcommits.org/en/v1.0.0/
