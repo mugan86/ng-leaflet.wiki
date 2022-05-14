@@ -43,3 +43,6 @@ Add `chmod a+x .husky/commit-msg`
 
 Use this reference to add correct commits follow Git Conventional Commits Styleguide:
 https://www.conventionalcommits.org/en/v1.0.0/
+
+More info about Git Hooks:
+https://git-scm.com/docs/githooks
